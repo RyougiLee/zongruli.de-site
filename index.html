@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="dark light" />
+		<!-- the prompt mark; here rather than in the layout so 404.html carries it too -->
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		<script>
+			// Set the theme before first paint so a reload never flashes the other theme.
+			// A saved choice wins; otherwise follow the system. CSS still follows the system without JS.
+			(function () {
+				var d = document.documentElement, t = null;
+				try { t = localStorage.getItem('theme'); } catch (e) {}
+				if (t !== 'light' && t !== 'dark') {
+					t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+					d.setAttribute('data-theme-source', 'system');
+				}
+				d.setAttribute('data-theme', t);
+			})();
+		</script>
+		<link href="./_app/immutable/entry/start.BEkzhVlh.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DclECHGd.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Dvz7Wx6N.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BtJhrvmD.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DcakEggw.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.DD4FPTP9.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.DPQHUGCn.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.GJKMX4KV.js" rel="modulepreload">
+		<!--1uha8ag--><meta http-equiv="refresh" content="0; url=/en/"/> <link rel="canonical" href="https://zongruli.de/en/"/> <meta name="robots" content="noindex"/><!----><title>zongruli.de</title>
+		<link href="./_app/immutable/assets/0.u4GnNq6q.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/2.BYeGF-mH.css" rel="stylesheet">
+	</head>
+	<body>
+		<div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[-1--><!--[--><main class="go px svelte-1uha8ag"><p>zongruli.de</p> <p><a href="/en/">→ /en/</a></p></main><!--]--><!--]--><!--]--><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_1q0jmi = {
+						base: new URL(".", location).pathname.slice(0, -1),
+						version: "1795894154123"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("./_app/immutable/entry/start.BEkzhVlh.js").then(async (kit) => {
+						kit.init(__sveltekit_1q0jmi);
+						const app = await import("./_app/immutable/entry/app.DD4FPTP9.js");
+						kit.start(app, element, {
+							node_ids: [0, 2],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
